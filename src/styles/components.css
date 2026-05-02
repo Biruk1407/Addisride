@@ -1,0 +1,705 @@
+/* ============================================
+   COMPONENT-SPECIFIC STYLES - ADDISRIDE
+   ============================================ */
+
+/* ============================================
+   RIDE CARD
+   ============================================ */
+
+.ride-card {
+  background: linear-gradient(135deg, #1a1a23 0%, #15151d 100%);
+  border-radius: 20px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  border: 1px solid #2a2a35;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.ride-card:hover {
+  transform: translateY(-2px);
+  border-color: #f57d14;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.ride-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.ride-card-price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #f57d14;
+}
+
+.ride-card-status {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+}
+
+/* ============================================
+   DRIVER CARD
+   ============================================ */
+
+.driver-card {
+  background: linear-gradient(135deg, #1a1a23 0%, #15151d 100%);
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid #2a2a35;
+  transition: all 0.3s ease;
+}
+
+.driver-card-header {
+  background: linear-gradient(135deg, #f57d14 0%, #d97706 100%);
+  padding: 1.5rem;
+  text-align: center;
+  position: relative;
+}
+
+.driver-card-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 4px solid white;
+  margin: 0 auto 0.75rem;
+  object-fit: cover;
+}
+
+.driver-card-name {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 0.25rem;
+}
+
+.driver-card-rating {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.875rem;
+}
+
+.driver-card-body {
+  padding: 1.25rem;
+}
+
+.driver-card-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #2a2a35;
+}
+
+.driver-card-personality {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.personality-item {
+  text-align: center;
+  padding: 0.5rem;
+  background: #0a0a0f;
+  border-radius: 12px;
+}
+
+/* ============================================
+   LOCATION SEARCH
+   ============================================ */
+
+.location-search {
+  position: relative;
+  width: 100%;
+}
+
+.location-search-input {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  background: #0a0a0f;
+  border: 1px solid #2a2a35;
+  border-radius: 16px;
+  color: white;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.location-search-input:focus {
+  outline: none;
+  border-color: #f57d14;
+  box-shadow: 0 0 0 3px rgba(245, 125, 20, 0.1);
+}
+
+.location-search-results {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: #1a1a23;
+  border-radius: 16px;
+  margin-top: 0.5rem;
+  max-height: 300px;
+  overflow-y: auto;
+  z-index: 100;
+  border: 1px solid #2a2a35;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.location-result-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+  border-bottom: 1px solid #2a2a35;
+}
+
+.location-result-item:hover {
+  background: #2a2a35;
+}
+
+.location-result-icon {
+  font-size: 1.25rem;
+}
+
+.location-result-name {
+  font-weight: 500;
+  flex: 1;
+}
+
+.location-result-zone {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.location-result-price {
+  color: #f57d14;
+  font-weight: bold;
+}
+
+/* ============================================
+   FARE NEGOTIATION
+   ============================================ */
+
+.negotiation-container {
+  background: #1a1a23;
+  border-radius: 20px;
+  padding: 1.25rem;
+  margin-top: 1rem;
+}
+
+.negotiation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.negotiation-price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #f57d14;
+}
+
+.negotiation-slider {
+  width: 100%;
+  margin: 1rem 0;
+}
+
+.negotiation-slider input {
+  width: 100%;
+  height: 4px;
+  -webkit-appearance: none;
+  background: #2a2a35;
+  border-radius: 2px;
+  outline: none;
+}
+
+.negotiation-slider input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  background: #f57d14;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.negotiation-feedback {
+  padding: 0.75rem;
+  border-radius: 12px;
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+.feedback-excellent {
+  background: rgba(16, 185, 129, 0.1);
+  color: #10b981;
+}
+
+.feedback-good {
+  background: rgba(245, 158, 11, 0.1);
+  color: #f59e0b;
+}
+
+.feedback-low {
+  background: rgba(239, 68, 68, 0.1);
+  color: #ef4444;
+}
+
+/* ============================================
+   MOOD SELECTOR
+   ============================================ */
+
+.mood-selector {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+}
+
+.mood-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: #1a1a23;
+  border: 1px solid #2a2a35;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 80px;
+}
+
+.mood-option:hover {
+  transform: translateY(-2px);
+  border-color: #f57d14;
+}
+
+.mood-option.active {
+  background: rgba(245, 125, 20, 0.1);
+  border-color: #f57d14;
+}
+
+.mood-option-icon {
+  font-size: 2rem;
+}
+
+.mood-option-label {
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* ============================================
+   PAYMENT METHOD CARD
+   ============================================ */
+
+.payment-method-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: #1a1a23;
+  border: 1px solid #2a2a35;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-bottom: 0.75rem;
+}
+
+.payment-method-card:hover {
+  transform: translateX(4px);
+  border-color: #f57d14;
+}
+
+.payment-method-card.selected {
+  background: rgba(245, 125, 20, 0.1);
+  border-color: #f57d14;
+}
+
+.payment-method-icon {
+  font-size: 1.5rem;
+}
+
+.payment-method-info {
+  flex: 1;
+}
+
+.payment-method-name {
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+.payment-method-description {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.payment-method-check {
+  color: #10b981;
+  font-size: 1.25rem;
+}
+
+/* ============================================
+   STATS CARD
+   ============================================ */
+
+.stats-card {
+  background: #1a1a23;
+  border-radius: 16px;
+  padding: 1rem;
+  text-align: center;
+  border: 1px solid #2a2a35;
+}
+
+.stats-card-value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #f57d14;
+  margin-bottom: 0.25rem;
+}
+
+.stats-card-label {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.stats-card-trend {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  margin-top: 0.5rem;
+  font-size: 0.7rem;
+}
+
+.trend-up {
+  color: #10b981;
+}
+
+.trend-down {
+  color: #ef4444;
+}
+
+/* ============================================
+   EARNINGS CHART
+   ============================================ */
+
+.earnings-chart {
+  background: #1a1a23;
+  border-radius: 20px;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.chart-title {
+  font-weight: bold;
+}
+
+.chart-value {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #f57d14;
+}
+
+.chart-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.75rem;
+  height: 150px;
+  margin-top: 1rem;
+}
+
+.chart-bar-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.chart-bar {
+  width: 100%;
+  background: #f57d14;
+  border-radius: 6px;
+  transition: height 0.3s ease;
+}
+
+.chart-bar-label {
+  font-size: 0.7rem;
+  color: #9ca3af;
+}
+
+/* ============================================
+   NOTIFICATION BADGE
+   ============================================ */
+
+.notification-badge {
+  position: relative;
+  display: inline-flex;
+}
+
+.notification-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  min-width: 18px;
+  height: 18px;
+  background: #ef4444;
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+}
+
+/* ============================================
+   LOADING SKELETON
+   ============================================ */
+
+.skeleton {
+  background: linear-gradient(90deg, #1a1a23 25%, #2a2a35 50%, #1a1a23 75%);
+  background-size: 200% 100%;
+  animation: skeletonLoading 1.5s infinite;
+  border-radius: 8px;
+}
+
+@keyframes skeletonLoading {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-text {
+  height: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.skeleton-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.skeleton-rect {
+  height: 100px;
+  border-radius: 12px;
+}
+
+/* ============================================
+   ROUTE PREVIEW
+   ============================================ */
+
+.route-preview {
+  background: #1a1a23;
+  border-radius: 16px;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.route-point {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.route-point-marker {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.route-point-marker-start {
+  background: #10b981;
+  color: white;
+}
+
+.route-point-marker-end {
+  background: #ef4444;
+  color: white;
+}
+
+.route-line {
+  margin-left: 11px;
+  width: 2px;
+  height: 30px;
+  background: #2a2a35;
+}
+
+.route-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #2a2a35;
+}
+
+.route-stat {
+  text-align: center;
+}
+
+.route-stat-label {
+  font-size: 0.7rem;
+  color: #9ca3af;
+}
+
+.route-stat-value {
+  font-weight: bold;
+  font-size: 0.875rem;
+}
+
+/* ============================================
+   SEARCH BAR
+   ============================================ */
+
+.search-bar {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.search-bar-input {
+  flex: 1;
+  padding: 0.875rem 1rem;
+  background: #0a0a0f;
+  border: 1px solid #2a2a35;
+  border-radius: 16px;
+  color: white;
+  font-size: 1rem;
+}
+
+.search-bar-input:focus {
+  outline: none;
+  border-color: #f57d14;
+}
+
+.search-bar-button {
+  padding: 0.875rem 1.5rem;
+  background: #f57d14;
+  border: none;
+  border-radius: 16px;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.search-bar-button:hover {
+  transform: scale(1.02);
+  background: #d97706;
+}
+
+/* ============================================
+   FILTER CHIPS
+   ============================================ */
+
+.filter-chips {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.filter-chip {
+  padding: 0.5rem 1rem;
+  background: #1a1a23;
+  border: 1px solid #2a2a35;
+  border-radius: 40px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filter-chip:hover {
+  border-color: #f57d14;
+}
+
+.filter-chip.active {
+  background: #f57d14;
+  color: black;
+  border-color: #f57d14;
+}
+
+/* ============================================
+   RIDE TIMELINE
+   ============================================ */
+
+.ride-timeline {
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.timeline-line {
+  position: absolute;
+  left: 0.5rem;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #2a2a35;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -1.25rem;
+  top: 0.5rem;
+  width: 0.75rem;
+  height: 0.75rem;
+  background: #f57d14;
+  border-radius: 50%;
+  border: 2px solid #0a0a0f;
+}
+
+.timeline-content {
+  padding-left: 0.5rem;
+}
+
+.timeline-date {
+  font-size: 0.7rem;
+  color: #9ca3af;
+  margin-bottom: 0.25rem;
+}
+
+.timeline-title {
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+.timeline-description {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
